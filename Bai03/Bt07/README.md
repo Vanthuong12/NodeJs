@@ -11,7 +11,7 @@
 - Tạo tập tin `bai07.js`:
   - Sử dụng module `http` và đối tượng `URL`.
   - Tạo Web Server tại cổng `3001`.
-  - Trang chủ (`/`): Giao diện hiện đại có các nút và liên kết click chuyển tiếp trang trực tiếp đến `/hello` và `/sum`, kèm form nhập liệu linh hoạt.
+  - Trang chủ (`/`): Giao diện hiện đại gồm 2 thẻ định danh Lời chào và Phép tính với nút click chuyển tiếp trang trực tiếp.
   - Khi truy cập `/hello?name=Minh`: Hiển thị giao diện thẻ Card có `Xin chào Minh` và nút quay về trang chủ.
   - Khi truy cập `/sum?a=10&b=20`: Hiển thị giao diện thẻ Card có `Tổng = 30` và nút quay về trang chủ.
   - Trả về thông báo lỗi định dạng thẻ Card (mã HTTP 400) nếu thiếu tham số hoặc giá trị không hợp lệ.
@@ -34,26 +34,35 @@
 
 ---
 
-## 4. Ảnh minh chứng giao diện và kết quả
-![Giao diện Web Server Bài 07](Picture19.png)
+## 4. Ảnh minh chứng các bước và kết quả thực hiện
+
+### 4.1. Khởi chạy Web Server trên Terminal
+![Chạy server bai07.js trên Terminal](Picture20.png)
+
+### 4.2. Giao diện trang chủ (Hỗ trợ click chuyển tiếp trang)
+![Giao diện trang chủ điều hướng](Picture21.png)
+
+### 4.3. Kết quả chuyển tiếp Lời chào (`/hello?name=Minh`)
+![Kết quả trang Lời chào](Picture22.png)
+
+### 4.4. Kết quả chuyển tiếp Phép tính tổng (`/sum?a=10&b=20`)
+![Kết quả trang Phép tính](Picture23.png)
+
+### 4.5. Kiểm thử trường hợp lỗi: Thiếu tham số name (`/hello`)
+![Kiểm thử lỗi thiếu tham số](Picture24.png)
+
+### 4.6. Kiểm thử trường hợp lỗi: Giá trị không hợp lệ (`/sum?a=abc&b=20`)
+![Kiểm thử lỗi giá trị không phải số](Picture25.png)
 
 ---
 
-## 5. Các tính năng tương tác trên trang Web:
-- **Click chuyển tiếp trang:**
-  - Nút **"Chuyển tiếp: Xin chào Minh →"** dẫn trực tiếp đến `/hello?name=Minh`.
-  - Nút **"Chuyển tiếp: Tổng = 30 →"** dẫn trực tiếp đến `/sum?a=10&b=20`.
-  - Các liên kết nhanh dưới chân trang: Chào Cao Văn Thượng, Chào Minh, Tổng 10 + 20, v.v.
-- **Form nhập liệu:**
-  - Nhập tên bất kỳ và bấm **"Gửi lời chào"** để chuyển đến trang chào cá nhân hóa.
-  - Nhập 2 số `a` và `b` rồi bấm **"Tính tổng"** để thực hiện phép tính.
-- **Nút quay về:** Tất cả các trang kết quả và trang lỗi đều có nút **"← Quay lại trang chủ"**.
-
----
-
-## 5. Kết quả kiểm thử các trường hợp
-- **Trang chủ (`http://localhost:3001/`):** Giao diện điều hướng Card hiện đại, hỗ trợ click chuyển tiếp.
-- **Truy cập `/hello?name=Minh`:** Hiển thị thẻ màu xanh lá nổi bật với dòng chữ **Xin chào Minh**.
-- **Truy cập `/sum?a=10&b=20`:** Hiển thị thẻ màu xanh lá nổi bật với dòng chữ **Tổng = 30** (chi tiết `10 + 20 = 30`).
-- **Truy cập `/hello` (thiếu tham số):** Thẻ màu đỏ báo lỗi HTTP 400: *Vui lòng cung cấp tham số name trên URL*.
-- **Truy cập `/sum?a=abc&b=20` (sai kiểu):** Thẻ màu đỏ báo lỗi HTTP 400: *Tham số a và b phải là giá trị số*.
+## 5. Kết quả cuối cùng
+- **Terminal:**
+  ```
+  Server đang chạy tại http://localhost:3001/
+  ```
+- **Trình duyệt Web:**
+  - **Trang chủ (`/`):** 2 thẻ định danh có nút **`Chuyển trang: Lời chào →`** và **`Chuyển trang: Phép tính →`**.
+  - **Trang `/hello?name=Minh`:** Thẻ màu xanh hiển thị rõ **Xin chào Minh**.
+  - **Trang `/sum?a=10&b=20`:** Thẻ màu xanh hiển thị rõ **Tổng = 30** (chi tiết `10 + 20 = 30`).
+  - **Trang lỗi (HTTP 400):** Thẻ màu đỏ thông báo lỗi chi tiết kèm nút **`← Quay lại trang chủ`**.

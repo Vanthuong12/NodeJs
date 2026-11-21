@@ -12,7 +12,7 @@
 ```
 VanThuong/
 ├── package.json          # Quản lý dependencies chung
-├── README.md             # Tài liệu tổng hợp toàn bộ bài thực hành & minh chứng
+├── README.md             # Tài liệu tổng hợp toàn bộ bài thực hành & minh chứng hình ảnh
 ├── .gitignore
 ├── Bai01/                # Cài đặt và làm quen Node.js LTS
 │   ├── hello.js
@@ -48,28 +48,37 @@ VanThuong/
     │   ├── package.json
     │   ├── package-lock.json
     │   ├── README.md
-    │   └── bai04.js      # Chạy trên database riêng qlsinhvien_bt04
+    │   ├── bai04.js      # Chạy trên database riêng qlsinhvien_bt04
+    │   ├── Picture13.png # Ảnh chạy lệnh bai04.js trên Terminal
+    │   └── Picture14.png # Ảnh kết quả dữ liệu lưu trong MongoDB
     ├── Bt05/
     │   ├── node_modules/ # Bản MongoDB độc lập
     │   ├── package.json
     │   ├── package-lock.json
     │   ├── README.md
     │   ├── bai05.js      # Chạy trên database riêng qlsinhvien_bt05
-    │   ├── Picture2.png  # Ảnh lọc điểm >= 7
-    │   ├── Picture3.png  # Ảnh cập nhật điểm sinh viên
-    │   └── Picture4.png  # Ảnh kiểm tra lại dữ liệu sau cập nhật
+    │   ├── Picture17.png # Ảnh lọc điểm >= 7 và sắp xếp giảm dần
+    │   └── Picture18.png # Ảnh cập nhật điểm sinh viên và kiểm tra
     ├── Bt06/
     │   ├── bai06.js
     │   ├── xulyDiem.js
-    │   └── README.md
+    │   ├── README.md
+    │   ├── Picture15.png # Ảnh chạy lệnh bai06.js trên Terminal
+    │   └── Picture16.png # Ảnh bảng xếp loại học tập
     └── Bt07/
         ├── bai07.js
-        └── README.md
+        ├── README.md
+        ├── Picture20.png # Ảnh chạy server bai07.js trên Terminal
+        ├── Picture21.png # Ảnh giao diện trang chủ điều hướng
+        ├── Picture22.png # Ảnh kết quả trang Lời chào (/hello?name=Minh)
+        ├── Picture23.png # Ảnh kết quả trang Phép tính (/sum?a=10&b=20)
+        ├── Picture24.png # Ảnh kiểm thử lỗi thiếu tham số (/hello)
+        └── Picture25.png # Ảnh kiểm thử lỗi không phải số (/sum?a=abc&b=20)
 ```
 
 ---
 
-## 📖 MÔ TẢ CÁC LỆNH VÀ KẾT QUẢ TỪNG BÀI
+## 📖 MÔ TẢ CÁC LỆNH, ẢNH MINH CHỨNG & KẾT QUẢ TỪNG BÀI
 
 ### 1. Bài 01: Cài đặt Node.js LTS và chạy `hello.js`
 - **Thư mục:** `Bai01/`
@@ -79,7 +88,7 @@ VanThuong/
   npm -v
   node hello.js
   ```
-- **Ảnh minh chứng:**  
+- **Ảnh minh chứng các bước:**  
   ![Minh chứng Bài 01](Bai01/Picture7.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
@@ -220,7 +229,7 @@ VanThuong/
   cd Bai03/Bt06
   node bai06.js
   ```
-- **Ảnh minh chứng:**  
+- **Ảnh minh chứng các bước:**  
   - *Thực thi lệnh:*  
     ![Chạy bai06.js](Bai03/Bt06/Picture15.png)  
   - *Bảng xếp loại:*  
@@ -248,16 +257,38 @@ VanThuong/
 
 ### 8. Bài 03 / Bt07: Web Server cổng 3001 xử lý URL Query Parameters & Điều hướng
 - **Thư mục:** `Bai03/Bt07/`
-- **Giao diện & Chức năng:** Trang chủ thiết kế dạng Card CSS hiện đại, có nút click chuyển tiếp trang trực tiếp đến `/hello` và `/sum`, kèm form nhập liệu linh hoạt.
+- **Giao diện & Chức năng:** Trang chủ thiết kế dạng Card CSS hiện đại, có 2 thẻ định danh hỗ trợ click chuyển tiếp trang trực tiếp đến `/hello` và `/sum`.
 - **Lệnh thực hiện:**
   ```bash
   cd Bai03/Bt07
   node bai07.js
   ```
-- **Ảnh minh chứng giao diện:**  
-  ![Giao diện Web Server Bt07](Bai03/Bt07/Picture19.png)
+- **Ảnh minh chứng các bước:**  
+  - *Khởi chạy Web Server:*  
+    ![Khởi chạy server bai07.js](Bai03/Bt07/Picture20.png)  
+  - *Giao diện trang chủ điều hướng:*  
+    ![Giao diện trang chủ Bt07](Bai03/Bt07/Picture21.png)  
+  - *Kết quả trang Lời chào (/hello?name=Minh):*  
+    ![Kết quả Lời chào Bt07](Bai03/Bt07/Picture22.png)  
+  - *Kết quả trang Phép tính (/sum?a=10&b=20):*  
+    ![Kết quả Phép tính Bt07](Bai03/Bt07/Picture23.png)  
+  - *Kiểm thử lỗi thiếu tham số (/hello):*  
+    ![Kiểm thử lỗi thiếu tham số Bt07](Bai03/Bt07/Picture24.png)  
+  - *Kiểm thử lỗi không phải số (/sum?a=abc&b=20):*  
+    ![Kiểm thử lỗi không phải số Bt07](Bai03/Bt07/Picture25.png)
 - **Kết quả cuối cùng khi kiểm thử:**
-  - `http://localhost:3001/` -> Giao diện điều hướng Card, click để chuyển trang.
+  - `http://localhost:3001/` -> Giao diện điều hướng Card, click chuyển tiếp trang.
   - `http://localhost:3001/hello?name=Minh` -> Thẻ kết quả nổi bật `Xin chào Minh` kèm nút quay lại trang chủ.
   - `http://localhost:3001/sum?a=10&b=20` -> Thẻ kết quả nổi bật `Tổng = 30` kèm nút quay lại trang chủ.
   - Khi thiếu tham số hoặc sai kiểu số: Thẻ báo lỗi mã 400 rõ ràng.
+
+---
+
+## 🚀 HƯỚNG DẪN NỘP BÀI LÊN GITHUB
+
+Toàn bộ dự án đã được khởi tạo và commit đầy đủ:
+```bash
+git remote add origin <URL_REPOSITORY_GITHUB_CỦA_BẠN>
+git branch -M main
+git push -u origin main
+```
