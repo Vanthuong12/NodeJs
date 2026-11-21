@@ -6,92 +6,123 @@
 
 ---
 
-## Danh sách các bài tập:
+## Danh sách các bài tập & Minh chứng chi tiết:
 
 ### 1. Bài 03 / Bt03: Thao tác tập tin với module `fs` (`bai03.js`)
-- **Yêu cầu:**
-  - Tạo tập tin `thongtin.txt` chứa Họ tên và Mã sinh viên.
-  - Đọc và hiển thị nội dung ra Terminal.
-  - Sử dụng `appendFile()` để ghi nối thêm Tên lớp vào cuối tập tin.
-  - Đọc lại tập tin để chứng minh nội dung đã được cập nhật thành công.
-- **Lệnh chạy:**
+- **Lệnh thực hiện:**
   ```bash
+  cd Bai03/Bt03
   node bai03.js
   ```
-- **Kết quả minh chứng:**
-  - Tập tin `thongtin.txt` được tạo và cập nhật đầy đủ:
-    ```
-    Họ và tên: Cao Văn Thượng
-    Mã sinh viên: CDCNTT18B29
-    Lớp: CĐ-CNTT18B
-    ```
+- **Ảnh minh chứng:**  
+  ![Minh chứng Bt03](Bt03/Picture12.png)
+- **Kết quả cuối cùng trên Terminal:**
+  ```
+  Nội dung tập tin ban đầu:
+  Họ và tên: Cao Văn Thượng
+  Mã sinh viên: CDCNTT18B29
+
+  Nội dung tập tin sau cập nhật:
+  Họ và tên: Cao Văn Thượng
+  Mã sinh viên: CDCNTT18B29
+  Lớp: CĐ-CNTT18B
+  ```
 
 ---
 
 ### 2. Bài 03 / Bt04: Kết nối và thêm dữ liệu vào MongoDB (`bai04.js`)
-- **Yêu cầu & Cấu hình:**
-  - Kết nối MongoDB đang chạy trên máy (`mongodb://127.0.0.1:27017`).
-  - **Bản Database riêng:** `qlsinhvien_bt04`, Collection: `students`.
-  - Thêm ít nhất 3 sinh viên bằng `insertMany()`, mỗi sinh viên gồm `masv`, `hoten`, `tuoi`, `diem`.
-  - Sử dụng `find()` hiển thị danh sách sinh viên lên Terminal và đóng kết nối sau khi hoàn thành.
-- **Lệnh chạy:**
+- **Cấu hình độc lập:** Bản database riêng `qlsinhvien_bt04`, thư mục `node_modules` và `package.json` riêng.
+- **Lệnh thực hiện:**
   ```bash
+  cd Bai03/Bt04
   node bai04.js
   ```
-- **Kết quả minh chứng:**
-  - Đã tạo database `qlsinhvien_bt04` độc lập.
-  - Terminal hiển thị bảng danh sách sinh viên trực quan bằng `console.table()`.
+- **Kết quả cuối cùng trên Terminal:**
+  ```
+  Danh sách sinh viên trong MongoDB:
+  ┌─────────┬────────┬──────────────────┬──────┬──────┐
+  │ (index) │ Mã SV  │ Họ và Tên        │ Tuổi │ Điểm │
+  ├─────────┼────────┼──────────────────┼──────┼──────┤
+  │ 0       │ 'SV01' │ 'Cao Văn Thượng' │ 20   │ 8.5  │
+  │ 1       │ 'SV02' │ 'Trần Thị Mai'   │ 19   │ 6.8  │
+  │ 2       │ 'SV03' │ 'Lê Hoàng Nam'   │ 21   │ 7.5  │
+  │ 3       │ 'SV04' │ 'Phạm Minh Tuấn' │ 20   │ 5    │
+  └─────────┴────────┴──────────────────┴──────┴──────┘
+  ```
 
 ---
 
 ### 3. Bài 03 / Bt05: Truy vấn và cập nhật dữ liệu MongoDB (`bai05.js`)
-- **Yêu cầu & Cấu hình:**
-  - **Bản Database riêng:** `qlsinhvien_bt05`, Collection: `students` (chạy độc lập, không phụ thuộc hay ảnh hưởng đến bài 4).
-  - Tự khởi tạo dữ liệu mẫu độc lập cho bài 5.
-  - Tìm các sinh viên có `diem >= 7` bằng `find()` và toán tử `$gte`.
-  - Sắp xếp kết quả theo điểm giảm dần bằng `.sort({ diem: -1 })`.
-  - Cập nhật điểm của một sinh viên theo `masv` bằng `updateOne()` và toán tử `$set`.
-  - Hiển thị lại thông tin sau cập nhật để kiểm tra kết quả.
-- **Lệnh chạy:**
+- **Cấu hình độc lập:** Bản database riêng `qlsinhvien_bt05`, thư mục `node_modules` và `package.json` riêng.
+- **Lệnh thực hiện:**
   ```bash
+  cd Bai03/Bt05
   node bai05.js
   ```
-- **Kết quả minh chứng:**
-  - Lọc và hiển thị chính xác các sinh viên điểm cao sắp xếp từ cao xuống thấp.
-  - Cập nhật thành công điểm cho sinh viên (ví dụ mã SV02 lên điểm 8.0).
+- **Ảnh minh chứng các bước:**
+  - *Lọc sinh viên điểm >= 7:*  
+    ![Lọc sinh viên điểm >= 7](Bt05/Picture2.png)
+  - *Cập nhật điểm sinh viên:*  
+    ![Cập nhật điểm](Bt05/Picture3.png)
+  - *Kiểm tra dữ liệu sau cập nhật:*  
+    ![Kết quả sau cập nhật](Bt05/Picture4.png)
+- **Kết quả cuối cùng trên Terminal:**
+  ```
+  Danh sách sinh viên có điểm >= 7 (sắp xếp giảm dần):
+  ┌─────────┬────────┬──────────────────┬──────┬──────┐
+  │ (index) │ Mã SV  │ Họ và Tên        │ Tuổi │ Điểm │
+  ├─────────┼────────┼──────────────────┼──────┼──────┤
+  │ 0       │ 'SV01' │ 'Cao Văn Thượng' │ 20   │ 8.5  │
+  │ 1       │ 'SV03' │ 'Lê Hoàng Nam'   │ 21   │ 7.5  │
+  └─────────┴────────┴──────────────────┴──────┴──────┘
+
+  Danh sách sinh viên sau khi cập nhật:
+  ┌─────────┬────────┬──────────────────┬──────┬──────┐
+  │ (index) │ Mã SV  │ Họ và Tên        │ Tuổi │ Điểm │
+  ├─────────┼────────┼──────────────────┼──────┼──────┤
+  │ 0       │ 'SV01' │ 'Cao Văn Thượng' │ 20   │ 8.5  │
+  │ 1       │ 'SV02' │ 'Trần Thị Mai'   │ 19   │ 8    │
+  │ 2       │ 'SV03' │ 'Lê Hoàng Nam'   │ 21   │ 7.5  │
+  │ 3       │ 'SV04' │ 'Phạm Minh Tuấn' │ 20   │ 5    │
+  └─────────┴────────┴──────────────────┴──────┴──────┘
+  ```
 
 ---
 
-### 4. Bài 03 / Bt06: Module xử lý điểm và xếp loại (`bai06.js` và `xulyDiem.js`)
-- **Yêu cầu:**
-  - Trong `xulyDiem.js`: Xây dựng hàm `tinhDiemTrungBinh(m1, m2, m3)` và `xepLoai(dtb)`:
-    - Giỏi: từ 8.0 trở lên
-    - Khá: từ 6.5 đến dưới 8.0
-    - Trung bình: từ 5.0 đến dưới 6.5
-    - Yếu: dưới 5.0
-  - Xuất các hàm bằng `module.exports`.
-  - Trong `bai06.js`: Dùng `require('./xulyDiem')` để gọi hàm.
-  - Tạo dữ liệu sinh viên và hiển thị họ tên, điểm trung bình và xếp loại lên Terminal.
-- **Lệnh chạy:**
+### 4. Bài 03 / Bt06: Module tính điểm và xếp loại (`bai06.js`, `xulyDiem.js`)
+- **Lệnh thực hiện:**
   ```bash
+  cd Bai03/Bt06
   node bai06.js
   ```
+- **Kết quả cuối cùng trên Terminal:**
+  ```
+  BẢNG TỔNG HỢP KẾT QUẢ HỌC TẬP:
+  ┌─────────┬─────┬──────────────────┬────────────┬────────────┬────────────┬─────────┬──────────────┐
+  │ (index) │ STT │ Họ và tên        │ Điểm Môn 1 │ Điểm Môn 2 │ Điểm Môn 3 │ Điểm TB │ Xếp loại     │
+  ├─────────┼─────┼──────────────────┼────────────┼────────────┼────────────┼─────────┼──────────────┤
+  │ 0       │ 1   │ 'Cao Văn Thượng' │ 8.5        │ 9          │ 8.5        │ 8.67    │ 'Giỏi'       │
+  │ 1       │ 2   │ 'Trần Thị Mai'   │ 7          │ 7.5        │ 6.5        │ 7       │ 'Khá'        │
+  │ 2       │ 3   │ 'Lê Hoàng Nam'   │ 5.5        │ 5          │ 5.5        │ 5.33    │ 'Trung bình' │
+  │ 3       │ 4   │ 'Phạm Minh Tuấn' │ 4          │ 4.5        │ 3.5        │ 4       │ 'Yếu'        │
+  └─────────┴─────┴──────────────────┴────────────┴────────────┴────────────┴─────────┴──────────────┘
+
+  DANH SÁCH CHI TIẾT SINH VIÊN:
+  - Sinh viên: Cao Văn Thượng       | Điểm TB: 8.67  | Xếp loại: Giỏi
+  - Sinh viên: Trần Thị Mai         | Điểm TB: 7     | Xếp loại: Khá
+  - Sinh viên: Lê Hoàng Nam         | Điểm TB: 5.33  | Xếp loại: Trung bình
+  - Sinh viên: Phạm Minh Tuấn       | Điểm TB: 4     | Xếp loại: Yếu
+  ```
 
 ---
 
-### 5. Bài 03 / Bt07: Web Server xử lý Query Parameters với module `http` và `URL` (`bai07.js`)
-- **Yêu cầu:**
-  - Tạo Web Server lắng nghe tại cổng `3001`.
-  - Sử dụng module `http` và đối tượng `URL`.
-  - Endpoint `/hello?name=Minh`: Hiển thị `Xin chào Minh`.
-  - Endpoint `/sum?a=10&b=20`: Hiển thị `Tổng = 30`.
-  - Trả về thông báo lỗi (mã 400) nếu thiếu tham số hoặc giá trị không hợp lệ.
-- **Lệnh chạy:**
+### 5. Bài 03 / Bt07: Web Server cổng 3001 xử lý URL query (`bai07.js`)
+- **Lệnh thực hiện:**
   ```bash
+  cd Bai03/Bt07
   node bai07.js
   ```
-- **Kiểm thử trên trình duyệt / curl:**
+- **Kết quả cuối cùng:**
   - `http://localhost:3001/hello?name=Minh` -> `Xin chào Minh`
   - `http://localhost:3001/sum?a=10&b=20` -> `Tổng = 30`
-  - `http://localhost:3001/hello` -> `Lỗi: Vui lòng cung cấp tham số "name"...`
-  - `http://localhost:3001/sum?a=abc&b=20` -> `Lỗi: Tham số "a" và "b" phải là giá trị số hợp lệ...`
+  - Thiếu tham số hoặc sai định dạng: Báo lỗi mã 400 rõ ràng.

@@ -2,43 +2,49 @@
 
 ## 1. Thông tin sinh viên
 - **Họ và tên:** Cao Văn Thượng
+- **Mã sinh viên:** CDCNTT18B29
 - **Lớp:** CĐ-CNTT18B
+
+---
 
 ## 2. Yêu cầu bài thực hành
 - Cài đặt Node.js LTS trên máy tính.
-- Kiểm tra phiên bản Node.js và npm bằng lệnh:
+- Chạy lệnh kiểm tra phiên bản:
   ```bash
   node -v
   npm -v
   ```
-- Tạo tập tin `hello.js` và thực thi bằng Node.js.
+- Tạo tập tin `hello.js` và chạy bằng Node.js.
 - Mô tả kết quả thực hiện.
 
-## 3. Kết quả thực hiện và minh chứng
+---
 
-### 3.1. Kiểm tra phiên bản Node.js và npm
-```bash
-> node -v
-v26.13.0
+## 3. Các lệnh thực hiện
+1. **Kiểm tra phiên bản Node.js:**
+   ```bash
+   node -v
+   ```
+2. **Kiểm tra phiên bản npm:**
+   ```bash
+   npm -v
+   ```
+3. **Thực thi tập tin `hello.js`:**
+   ```bash
+   node hello.js
+   ```
 
-> npm -v
-11.20.0
+---
+
+## 4. Ảnh minh chứng các bước thực hiện
+![Minh chứng cài đặt và chạy Node.js](Picture7.png)
+
+---
+
+## 5. Kết quả cuối cùng trên Terminal
 ```
-- **Nhận xét:** Máy đã cài đặt thành công phiên bản Node.js LTS v26.13.0 và npm v11.20.0.
-
-### 3.2. Chạy tập tin `hello.js`
-Lệnh thực thi:
-```bash
-node hello.js
-```
-
-Kết quả hiển thị trên Terminal:
-```
-=== BÀI THỰC HÀNH 01: LÀM QUEN VỚI NODE.JS ===
 Xin chào! Tôi là: Cao Văn Thượng
+Mã sinh viên: CDCNTT18B29
 Lớp: CĐ-CNTT18B
 Phiên bản Node.js: v26.13.0
-Chạy ứng dụng Node.js đầu tiên thành công!
 ```
-
-- **Mô tả kết quả:** Chương trình `hello.js` đã thực thi thành công thông qua Node.js runtime, in ra màn hình thông tin sinh viên và phiên bản Node.js hiện tại.
+- **Nhận xét kết quả:** Node.js runtime (v26.13.0) và npm (11.20.0) hoạt động hoàn hảo, tập tin `hello.js` hiển thị chính xác toàn bộ thông tin sinh viên.

@@ -1,6 +1,13 @@
 ﻿# BÀI THỰC HÀNH 02 - BT02: HIỂN THỊ HỌ TÊN VÀ MÃ SINH VIÊN
 
-## 1. Yêu cầu bài thực hành
+## 1. Thông tin sinh viên
+- **Họ và tên:** Cao Văn Thượng
+- **Mã sinh viên:** CDCNTT18B29
+- **Lớp:** CĐ-CNTT18B
+
+---
+
+## 2. Yêu cầu bài thực hành
 - Tạo ứng dụng Node.js sử dụng module `http`.
 - Server chạy tại cổng `3000`.
 - Khi người dùng truy cập trang chủ (`/`), trả về trang HTML có hiển thị đầy đủ:
@@ -9,22 +16,45 @@
   - **Lớp:** CĐ-CNTT18B
 - Nộp liên kết GitHub và mô tả cách chạy.
 
-## 2. Mô tả cách chạy ứng dụng
-1. Di chuyển vào thư mục bài tập:
+---
+
+## 3. Các lệnh thực hiện
+1. **Di chuyển vào thư mục bài tập:**
    ```bash
    cd Bai02/Bt02
    ```
-2. Khởi chạy ứng dụng:
+2. **Khởi chạy ứng dụng:**
    ```bash
    node server.js
    ```
-   Terminal sẽ xuất hiện thông báo:
-   ```
-   Server Bt02 đang chạy tại http://localhost:3000/
-   Truy cập trang chủ để xem Họ tên và Mã sinh viên.
-   ```
-3. Mở trình duyệt web bất kỳ (Chrome, Cốc Cốc, Edge, Firefox, v.v.), nhập đường dẫn:
+3. **Mở trình duyệt web truy cập trang chủ:**
    ```
    http://localhost:3000
    ```
-4. Trang web sẽ hiển thị thẻ hồ sơ sinh viên gồm Họ tên và Mã sinh viên rõ ràng, căn giữa màn hình với giao diện hiện đại.
+
+---
+
+## 4. Ảnh minh chứng các bước và kết quả
+- **Ảnh chạy lệnh trên Terminal:**  
+  ![Chạy server trên terminal](Picture10.png)
+
+- **Ảnh kết quả trang Profile trên trình duyệt:**  
+  ![Kết quả hiển thị trên trình duyệt](Picture11.png)
+
+---
+
+## 5. Kết quả cuối cùng
+- **Terminal:**
+  ```
+  Server Bt02 đang chạy tại http://localhost:3000/
+  Truy cập trang chủ để xem Họ tên và Mã sinh viên.
+  ```
+- **Trình duyệt Web (`http://localhost:3000`):**  
+  Hiển thị thẻ hồ sơ sinh viên gồm:
+  - Avatar: **CT**
+  - Tiêu đề: **HỒ SƠ SINH VIÊN**
+  - Họ và tên: **Cao Văn Thượng**
+  - Mã sinh viên: **CDCNTT18B29**
+  - Lớp: **CĐ-CNTT18B**
+  - Cổng kết nối: **3000**
+  - Trạng thái: **Server đang chạy ổn định**

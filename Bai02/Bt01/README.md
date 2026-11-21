@@ -1,25 +1,55 @@
-﻿# BÀI THỰC HÀNH 02 - BT01: HTTP SERVER BẰNG NODE.JS THUẦN
+﻿# BÀI THỰC HÀNH 02 - BT01: TẠO HTTP SERVER BẰNG NODE.JS THUẦN
 
-## 1. Yêu cầu
+## 1. Thông tin sinh viên
+- **Họ và tên:** Cao Văn Thượng
+- **Mã sinh viên:** CDCNTT18B29
+- **Lớp:** CĐ-CNTT18B
+
+---
+
+## 2. Yêu cầu bài thực hành
 - Tạo HTTP server bằng Node.js thuần (sử dụng module có sẵn `http`).
-- Lắng nghe tại `localhost:3000`.
-- Khi người dùng truy cập, trả về trang HTML chứa tên sinh viên: **Cao Văn Thượng**.
+- Server lắng nghe tại cổng `3000`.
+- Khi người dùng truy cập `http://localhost:3000`, trả về trang HTML chứa tên sinh viên.
 - Đẩy mã nguồn lên GitHub.
 
-## 2. Cách thực hiện
-- Sử dụng module `http` của Node.js: `require('http')`.
-- Sử dụng phương thức `http.createServer()` để khởi tạo server.
-- Sử dụng `res.setHeader('Content-Type', 'text/html; charset=utf-8')` để hiển thị chuẩn tiếng Việt.
-- Dùng `res.end()` để gửi mã HTML về trình duyệt.
-- Dùng `server.listen(3000, 'localhost')` để mở cổng 3000.
+---
 
-## 3. Hướng dẫn chạy chương trình
-1. Mở Terminal tại thư mục `Bai02/Bt01`:
+## 3. Các lệnh thực hiện
+1. **Di chuyển vào thư mục bài tập:**
+   ```bash
+   cd Bai02/Bt01
+   ```
+2. **Khởi chạy HTTP Server:**
    ```bash
    node server.js
    ```
-2. Mở trình duyệt web và truy cập vào địa chỉ:
+3. **Mở trình duyệt web và truy cập:**
    ```
    http://localhost:3000
    ```
-3. Kết quả: Trình duyệt hiển thị trang giao diện đẹp mắt với tên sinh viên "Cao Văn Thượng".
+
+---
+
+## 4. Ảnh minh chứng các bước và kết quả
+- **Ảnh chạy lệnh trên Terminal:**  
+  ![Chạy lệnh khởi động server](Picture8.png)
+
+- **Ảnh kết quả hiển thị trên trình duyệt Web:**  
+  ![Kết quả hiển thị trên trình duyệt](Picture9.png)
+
+---
+
+## 5. Kết quả cuối cùng
+- **Terminal:**
+  ```
+  Server đang lắng nghe tại: http://localhost:3000/
+  Nhấn Ctrl + C để dừng server.
+  ```
+- **Trình duyệt Web (`http://localhost:3000`):**  
+  Hiển thị trang giao diện HTML với tiêu đề bài thực hành, kèm dòng chữ:
+  ```
+  Sinh viên: Cao Văn Thượng
+  Lớp: CĐ-CNTT18B
+  Truy cập cổng 3000 thành công!
+  ```
