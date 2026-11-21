@@ -4,22 +4,27 @@ const { MongoClient } = require('mongodb');
 const uri = 'mongodb://127.0.0.1:27017';
 const client = new MongoClient(uri);
 
+// Sử dụng bản Database MongoDB riêng biệt cho Bài 04: qlsinhvien_bt04
+const DB_NAME = 'qlsinhvien_bt04';
+const COLLECTION_NAME = 'students';
+
 async function main() {
     try {
         console.log("====================================================");
         console.log("   BÀI 03 - BT04: THÊM DỮ LIỆU VÀO MONGODB           ");
+        console.log("   (Sử dụng bản Database riêng: " + DB_NAME + ")    ");
         console.log("====================================================\n");
 
         // 1. Kết nối MongoDB đang chạy trên máy
         await client.connect();
         console.log("[Bước 1] Đã kết nối thành công đến MongoDB tại: " + uri);
 
-        // 2. Sử dụng database qlsinhvien, collection students
-        const db = client.db('qlsinhvien');
-        const studentsCollection = db.collection('students');
-        console.log("[Bước 2] Đang sử dụng database: 'qlsinhvien', collection: 'students'");
+        // 2. Sử dụng database qlsinhvien_bt04, collection students
+        const db = client.db(DB_NAME);
+        const studentsCollection = db.collection(COLLECTION_NAME);
+        console.log(`[Bước 2] Sử dụng Database: '${DB_NAME}', Collection: '${COLLECTION_NAME}'`);
 
-        // Làm sạch collection trước khi thêm để tránh trùng lặp khi chạy lại nhiều lần
+        // Làm sạch dữ liệu cũ trong collection của bài 4
         await studentsCollection.deleteMany({});
         console.log(" -> Đã làm sạch dữ liệu cũ trong collection.");
 
@@ -56,7 +61,7 @@ async function main() {
         console.log(`\n[Bước 3] Đã thêm thành công ${result.insertedCount} sinh viên bằng insertMany()!`);
 
         // 4. Sử dụng find() hiển thị danh sách sinh viên
-        console.log("\n[Bước 4] Danh sách sinh viên từ MongoDB (sử dụng find()):");
+        console.log(`\n[Bước 4] Danh sách sinh viên từ MongoDB (Database: '${DB_NAME}'):`);
         console.log("----------------------------------------------------------------------");
         const list = await studentsCollection.find({}).toArray();
         console.table(list.map(s => ({
