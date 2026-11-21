@@ -1,10 +1,10 @@
-const fs = require('fs');
+﻿const fs = require('fs');
 const path = require('path');
 
 const filePath = path.join(__dirname, 'thongtin.txt');
 
 // 1. Tạo tập tin thongtin.txt chứa họ tên và mã sinh viên
-const thongTinBanDau = "Họ và tên: Nguyễn Văn Thưởng\nMã sinh viên: CB261018B01\n";
+const thongTinBanDau = "Họ và tên: Cao Văn Thượng\nMã sinh viên: CDCNTT18B29\n";
 
 fs.writeFile(filePath, thongTinBanDau, 'utf8', (err) => {
     if (err) return console.error("Lỗi tạo file:", err);

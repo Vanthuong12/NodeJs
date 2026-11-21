@@ -1,7 +1,7 @@
-# BÀI THỰC HÀNH 01: CÀI ĐẶT VÀ LÀM QUEN VỚI NODE.JS
+﻿# BÀI THỰC HÀNH 01: CÀI ĐẶT VÀ LÀM QUEN VỚI NODE.JS
 
 ## 1. Thông tin sinh viên
-- **Họ và tên:** Nguyễn Văn Thưởng
+- **Họ và tên:** Cao Văn Thượng
 - **Lớp:** CĐ-CNTT18B
 
 ## 2. Yêu cầu bài thực hành
@@ -35,7 +35,7 @@ node hello.js
 Kết quả hiển thị trên Terminal:
 ```
 === BÀI THỰC HÀNH 01: LÀM QUEN VỚI NODE.JS ===
-Xin chào! Tôi là: Nguyễn Văn Thưởng
+Xin chào! Tôi là: Cao Văn Thượng
 Lớp: CĐ-CNTT18B
 Phiên bản Node.js: v26.13.0
 Chạy ứng dụng Node.js đầu tiên thành công!

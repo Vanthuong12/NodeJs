@@ -1,4 +1,4 @@
-const http = require('http');
+﻿const http = require('http');
 
 const hostname = 'localhost';
 const port = 3000;
@@ -87,7 +87,7 @@ const server = http.createServer((req, res) => {
         </head>
         <body>
             <div class="profile-card">
-                <div class="avatar">VT</div>
+                <div class="avatar">CT</div>
                 <h2>HỒ SƠ SINH VIÊN</h2>
                 <div class="info-item">
                     <span class="label">Họ và tên:</span>
@@ -95,7 +95,7 @@ const server = http.createServer((req, res) => {
                 </div>
                 <div class="info-item">
                     <span class="label">Mã sinh viên:</span>
-                    <span class="value">CB261018B01</span>
+                    <span class="value">CDCNTT18B29</span>
                 </div>
                 <div class="info-item">
                     <span class="label">Lớp:</span>

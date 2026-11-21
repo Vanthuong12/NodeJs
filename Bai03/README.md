@@ -1,8 +1,8 @@
-# BÀI THỰC HÀNH 03: NODE.JS CƠ BẢN VÀ MONGODB
+﻿# BÀI THỰC HÀNH 03: NODE.JS CƠ BẢN VÀ MONGODB
 
-**Sinh viên thực hiện:** Nguyễn Văn Thưởng  
+**Sinh viên thực hiện:** Cao Văn Thượng  
 **Lớp:** CĐ-CNTT18B  
-**Mã sinh viên:** CB261018B01  
+**Mã sinh viên:** CDCNTT18B29  
 
 ---
 
@@ -21,8 +21,8 @@
 - **Kết quả minh chứng:**
   - Tập tin `thongtin.txt` được tạo và cập nhật đầy đủ:
     ```
-    Họ và tên: Nguyễn Văn Thưởng
-    Mã sinh viên: CB261018B01
+    Họ và tên: Cao Văn Thượng
+    Mã sinh viên: CDCNTT18B29
     Lớp: CĐ-CNTT18B
     ```
 

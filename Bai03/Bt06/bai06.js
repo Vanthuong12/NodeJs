@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Tập tin bai06.js
  * Sử dụng require() để gọi các hàm từ module xulyDiem.js
  */
@@ -12,7 +12,7 @@ console.log("===============================================================\n")
 // Tạo dữ liệu ít nhất 3 sinh viên với điểm 3 môn
 const danhSachSinhVien = [
     {
-        hoten: "Nguyễn Văn Thưởng",
+        hoten: "Cao Văn Thượng",
         mon1: 8.5,
         mon2: 9.0,
         mon3: 8.5

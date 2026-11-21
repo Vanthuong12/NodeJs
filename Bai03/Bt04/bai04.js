@@ -1,4 +1,4 @@
-const { MongoClient } = require('mongodb');
+﻿const { MongoClient } = require('mongodb');
 
 // Chuỗi kết nối MongoDB đang chạy trên máy (cổng mặc định 27017)
 const uri = 'mongodb://127.0.0.1:27017';
@@ -33,7 +33,7 @@ async function main() {
         const danhSachSinhVien = [
             {
                 masv: "SV01",
-                hoten: "Nguyễn Văn Thưởng",
+                hoten: "Cao Văn Thượng",
                 tuoi: 20,
                 diem: 8.5
             },

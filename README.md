@@ -1,8 +1,8 @@
-# BÀI TẬP THỰC HÀNH NODE.JS & MONGODB
+﻿# BÀI TẬP THỰC HÀNH NODE.JS & MONGODB
 
-**Họ và tên:** Nguyễn Văn Thưởng  
+**Họ và tên:** Cao Văn Thượng  
 **Lớp:** CĐ-CNTT18B  
-**Mã sinh viên:** CB261018B01  
+**Mã sinh viên:** CDCNTT18B29  
 **Môn học:** Lập trình Node.js  
 
 ---

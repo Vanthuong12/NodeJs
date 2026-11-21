@@ -1,9 +1,9 @@
-# BÀI THỰC HÀNH 02 - BT01: HTTP SERVER BẰNG NODE.JS THUẦN
+﻿# BÀI THỰC HÀNH 02 - BT01: HTTP SERVER BẰNG NODE.JS THUẦN
 
 ## 1. Yêu cầu
 - Tạo HTTP server bằng Node.js thuần (sử dụng module có sẵn `http`).
 - Lắng nghe tại `localhost:3000`.
-- Khi người dùng truy cập, trả về trang HTML chứa tên sinh viên: **Nguyễn Văn Thưởng**.
+- Khi người dùng truy cập, trả về trang HTML chứa tên sinh viên: **Cao Văn Thượng**.
 - Đẩy mã nguồn lên GitHub.
 
 ## 2. Cách thực hiện
@@ -22,4 +22,4 @@
    ```
    http://localhost:3000
    ```
-3. Kết quả: Trình duyệt hiển thị trang giao diện đẹp mắt với tên sinh viên "Nguyễn Văn Thưởng".
+3. Kết quả: Trình duyệt hiển thị trang giao diện đẹp mắt với tên sinh viên "Cao Văn Thượng".
