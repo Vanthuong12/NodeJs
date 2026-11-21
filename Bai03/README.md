@@ -29,9 +29,9 @@
 ---
 
 ### 2. Bài 03 / Bt04: Kết nối và thêm dữ liệu vào MongoDB (`bai04.js`)
-- **Yêu cầu:**
+- **Yêu cầu & Cấu hình:**
   - Kết nối MongoDB đang chạy trên máy (`mongodb://127.0.0.1:27017`).
-  - Database: `qlsinhvien`, Collection: `students`.
+  - **Bản Database riêng:** `qlsinhvien_bt04`, Collection: `students`.
   - Thêm ít nhất 3 sinh viên bằng `insertMany()`, mỗi sinh viên gồm `masv`, `hoten`, `tuoi`, `diem`.
   - Sử dụng `find()` hiển thị danh sách sinh viên lên Terminal và đóng kết nối sau khi hoàn thành.
 - **Lệnh chạy:**
@@ -39,14 +39,15 @@
   node bai04.js
   ```
 - **Kết quả minh chứng:**
-  - Đã thêm thành công các sinh viên vào collection `students`.
+  - Đã tạo database `qlsinhvien_bt04` độc lập.
   - Terminal hiển thị bảng danh sách sinh viên trực quan bằng `console.table()`.
 
 ---
 
 ### 3. Bài 03 / Bt05: Truy vấn và cập nhật dữ liệu MongoDB (`bai05.js`)
-- **Yêu cầu:**
-  - Sử dụng collection `students` của Bài 4.
+- **Yêu cầu & Cấu hình:**
+  - **Bản Database riêng:** `qlsinhvien_bt05`, Collection: `students` (chạy độc lập, không phụ thuộc hay ảnh hưởng đến bài 4).
+  - Tự khởi tạo dữ liệu mẫu độc lập cho bài 5.
   - Tìm các sinh viên có `diem >= 7` bằng `find()` và toán tử `$gte`.
   - Sắp xếp kết quả theo điểm giảm dần bằng `.sort({ diem: -1 })`.
   - Cập nhật điểm của một sinh viên theo `masv` bằng `updateOne()` và toán tử `$set`.
