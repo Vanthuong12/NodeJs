@@ -238,14 +238,16 @@ VanThuong/
 
 ---
 
-### 8. Bài 03 / Bt07: Web Server cổng 3001 xử lý URL Query Parameters
+### 8. Bài 03 / Bt07: Web Server cổng 3001 xử lý URL Query Parameters & Điều hướng
 - **Thư mục:** `Bai03/Bt07/`
+- **Giao diện & Chức năng:** Trang chủ thiết kế dạng Card CSS hiện đại, có nút click chuyển tiếp trang trực tiếp đến `/hello` và `/sum`, kèm form nhập liệu linh hoạt.
 - **Lệnh thực hiện:**
   ```bash
   cd Bai03/Bt07
   node bai07.js
   ```
 - **Kết quả cuối cùng khi kiểm thử:**
-  - `http://localhost:3001/hello?name=Minh` -> `Xin chào Minh`
-  - `http://localhost:3001/sum?a=10&b=20` -> `Tổng = 30`
-  - Khi thiếu tham số hoặc sai kiểu số: Báo lỗi mã 400 rõ ràng.
+  - `http://localhost:3001/` -> Giao diện điều hướng Card, click để chuyển trang.
+  - `http://localhost:3001/hello?name=Minh` -> Thẻ kết quả nổi bật `Xin chào Minh` kèm nút quay lại trang chủ.
+  - `http://localhost:3001/sum?a=10&b=20` -> Thẻ kết quả nổi bật `Tổng = 30` kèm nút quay lại trang chủ.
+  - Khi thiếu tham số hoặc sai kiểu số: Thẻ báo lỗi mã 400 rõ ràng.

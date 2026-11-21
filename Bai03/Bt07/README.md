@@ -1,4 +1,4 @@
-# BÀI THỰC HÀNH 03 - BT07: WEB SERVER XỬ LÝ QUERY PARAMETERS
+# BÀI THỰC HÀNH 03 - BT07: WEB SERVER XỬ LÝ QUERY PARAMETERS & ĐIỀU HƯỚNG
 
 ## 1. Thông tin sinh viên
 - **Họ và tên:** Cao Văn Thượng
@@ -11,9 +11,10 @@
 - Tạo tập tin `bai07.js`:
   - Sử dụng module `http` và đối tượng `URL`.
   - Tạo Web Server tại cổng `3001`.
-  - Khi truy cập `/hello?name=Minh`, hiển thị `Xin chào Minh`.
-  - Khi truy cập `/sum?a=10&b=20`, hiển thị `Tổng = 30`.
-  - Trả về thông báo lỗi nếu thiếu tham số hoặc giá trị không hợp lệ.
+  - Trang chủ (`/`): Giao diện hiện đại có các nút và liên kết click chuyển tiếp trang trực tiếp đến `/hello` và `/sum`, kèm form nhập liệu linh hoạt.
+  - Khi truy cập `/hello?name=Minh`: Hiển thị giao diện thẻ Card có `Xin chào Minh` và nút quay về trang chủ.
+  - Khi truy cập `/sum?a=10&b=20`: Hiển thị giao diện thẻ Card có `Tổng = 30` và nút quay về trang chủ.
+  - Trả về thông báo lỗi định dạng thẻ Card (mã HTTP 400) nếu thiếu tham số hoặc giá trị không hợp lệ.
 
 ---
 
@@ -26,42 +27,28 @@
    ```bash
    node bai07.js
    ```
-3. **Mở trình duyệt hoặc dùng curl kiểm thử các endpoint:**
-   - **Test 1 - Chào hỏi:**
-     ```
-     http://localhost:3001/hello?name=Minh
-     ```
-   - **Test 2 - Tính tổng:**
-     ```
-     http://localhost:3001/sum?a=10&b=20
-     ```
-   - **Test 3 - Lỗi thiếu tham số:**
-     ```
-     http://localhost:3001/hello
-     ```
-   - **Test 4 - Lỗi tham số không phải là số:**
-     ```
-     http://localhost:3001/sum?a=abc&b=20
-     ```
+3. **Mở trình duyệt web truy cập trang chủ:**
+   ```
+   http://localhost:3001/
+   ```
 
 ---
 
-## 4. Kết quả cuối cùng
-- **Truy cập `/hello?name=Minh`:**
-  ```
-  Xin chào Minh
-  ```
-- **Truy cập `/sum?a=10&b=20`:**
-  ```
-  Tổng = 30
-  ```
-- **Truy cập `/hello` (thiếu tham số):**
-  ```
-  HTTP 400 Bad Request
-  Lỗi: Vui lòng cung cấp tham số "name". Ví dụ: /hello?name=Minh
-  ```
-- **Truy cập `/sum?a=abc&b=20` (giá trị không hợp lệ):**
-  ```
-  HTTP 400 Bad Request
-  Lỗi: Tham số "a" và "b" phải là giá trị số hợp lệ. Ví dụ: /sum?a=10&b=20
-  ```
+## 4. Các tính năng tương tác trên trang Web:
+- **Click chuyển tiếp trang:**
+  - Nút **"Chuyển tiếp: Xin chào Minh →"** dẫn trực tiếp đến `/hello?name=Minh`.
+  - Nút **"Chuyển tiếp: Tổng = 30 →"** dẫn trực tiếp đến `/sum?a=10&b=20`.
+  - Các liên kết nhanh dưới chân trang: Chào Cao Văn Thượng, Chào Minh, Tổng 10 + 20, v.v.
+- **Form nhập liệu:**
+  - Nhập tên bất kỳ và bấm **"Gửi lời chào"** để chuyển đến trang chào cá nhân hóa.
+  - Nhập 2 số `a` và `b` rồi bấm **"Tính tổng"** để thực hiện phép tính.
+- **Nút quay về:** Tất cả các trang kết quả và trang lỗi đều có nút **"← Quay lại trang chủ"**.
+
+---
+
+## 5. Kết quả kiểm thử các trường hợp
+- **Trang chủ (`http://localhost:3001/`):** Giao diện điều hướng Card hiện đại, hỗ trợ click chuyển tiếp.
+- **Truy cập `/hello?name=Minh`:** Hiển thị thẻ màu xanh lá nổi bật với dòng chữ **Xin chào Minh**.
+- **Truy cập `/sum?a=10&b=20`:** Hiển thị thẻ màu xanh lá nổi bật với dòng chữ **Tổng = 30** (chi tiết `10 + 20 = 30`).
+- **Truy cập `/hello` (thiếu tham số):** Thẻ màu đỏ báo lỗi HTTP 400: *Vui lòng cung cấp tham số name trên URL*.
+- **Truy cập `/sum?a=abc&b=20` (sai kiểu):** Thẻ màu đỏ báo lỗi HTTP 400: *Tham số a và b phải là giá trị số*.
