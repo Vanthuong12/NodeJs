@@ -36,7 +36,16 @@
 
 ---
 
-## 4. Kết quả cuối cùng trên Terminal
+## 4. Ảnh minh chứng các bước và kết quả
+- **Ảnh thực thi tập tin `bai06.js`:**  
+  ![Chạy bai06.js](Picture15.png)
+
+- **Ảnh kết quả tính điểm và bảng xếp loại học tập:**  
+  ![Bảng xếp loại học tập](Picture16.png)
+
+---
+
+## 5. Kết quả cuối cùng trên Terminal
 ```
 BẢNG TỔNG HỢP KẾT QUẢ HỌC TẬP:
 ┌─────────┬─────┬──────────────────┬────────────┬────────────┬────────────┬─────────┬──────────────┐

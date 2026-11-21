@@ -157,6 +157,11 @@ VanThuong/
   cd Bai03/Bt04
   node bai04.js
   ```
+- **Ảnh minh chứng các bước:**  
+  - *Chạy lệnh trên Terminal:*  
+    ![Chạy lệnh Bt04](Bai03/Bt04/Picture13.png)  
+  - *Dữ liệu MongoDB lưu trữ:*  
+    ![Kết quả MongoDB Bt04](Bai03/Bt04/Picture14.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   Danh sách sinh viên trong MongoDB:
@@ -182,11 +187,9 @@ VanThuong/
   ```
 - **Ảnh minh chứng các bước:**  
   - *Lọc sinh viên điểm >= 7 & sắp xếp giảm dần:*  
-    ![Lọc sinh viên](Bai03/Bt05/Picture2.png)
-  - *Cập nhật điểm sinh viên SV02 lên 8.0:*  
-    ![Cập nhật điểm](Bai03/Bt05/Picture3.png)
-  - *Kiểm tra dữ liệu sau cập nhật:*  
-    ![Kết quả sau cập nhật](Bai03/Bt05/Picture4.png)
+    ![Lọc sinh viên](Bai03/Bt05/Picture17.png)  
+  - *Cập nhật điểm và kiểm tra kết quả:*  
+    ![Cập nhật điểm](Bai03/Bt05/Picture18.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   Danh sách sinh viên có điểm >= 7 (sắp xếp giảm dần):
@@ -217,6 +220,11 @@ VanThuong/
   cd Bai03/Bt06
   node bai06.js
   ```
+- **Ảnh minh chứng:**  
+  - *Thực thi lệnh:*  
+    ![Chạy bai06.js](Bai03/Bt06/Picture15.png)  
+  - *Bảng xếp loại:*  
+    ![Bảng xếp loại](Bai03/Bt06/Picture16.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   BẢNG TỔNG HỢP KẾT QUẢ HỌC TẬP:
@@ -246,6 +254,8 @@ VanThuong/
   cd Bai03/Bt07
   node bai07.js
   ```
+- **Ảnh minh chứng giao diện:**  
+  ![Giao diện Web Server Bt07](Bai03/Bt07/Picture19.png)
 - **Kết quả cuối cùng khi kiểm thử:**
   - `http://localhost:3001/` -> Giao diện điều hướng Card, click để chuyển trang.
   - `http://localhost:3001/hello?name=Minh` -> Thẻ kết quả nổi bật `Xin chào Minh` kèm nút quay lại trang chủ.

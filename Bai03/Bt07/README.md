@@ -34,7 +34,12 @@
 
 ---
 
-## 4. Các tính năng tương tác trên trang Web:
+## 4. Ảnh minh chứng giao diện và kết quả
+![Giao diện Web Server Bài 07](Picture19.png)
+
+---
+
+## 5. Các tính năng tương tác trên trang Web:
 - **Click chuyển tiếp trang:**
   - Nút **"Chuyển tiếp: Xin chào Minh →"** dẫn trực tiếp đến `/hello?name=Minh`.
   - Nút **"Chuyển tiếp: Tổng = 30 →"** dẫn trực tiếp đến `/sum?a=10&b=20`.

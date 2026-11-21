@@ -37,13 +37,10 @@
 
 ## 4. Ảnh minh chứng các bước và kết quả
 - **Ảnh minh chứng 1 (Lọc sinh viên điểm >= 7 & sắp xếp giảm dần):**  
-  ![Lọc sinh viên điểm >= 7](Picture2.png)
+  ![Lọc sinh viên điểm >= 7](Picture17.png)
 
-- **Ảnh minh chứng 2 (Cập nhật điểm sinh viên trong MongoDB):**  
-  ![Cập nhật điểm sinh viên](Picture3.png)
-
-- **Ảnh minh chứng 3 (Kiểm tra lại dữ liệu sau cập nhật):**  
-  ![Kết quả sau cập nhật](Picture4.png)
+- **Ảnh minh chứng 2 (Cập nhật điểm sinh viên và kiểm tra kết quả):**  
+  ![Cập nhật điểm sinh viên](Picture18.png)
 
 ---
 

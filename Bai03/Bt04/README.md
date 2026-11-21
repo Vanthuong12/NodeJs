@@ -34,7 +34,16 @@
 
 ---
 
-## 4. Kết quả cuối cùng trên Terminal
+## 4. Ảnh minh chứng các bước và kết quả
+- **Ảnh chạy lệnh trên Terminal:**  
+  ![Chạy lệnh bai04.js](Picture13.png)
+
+- **Ảnh kết quả hiển thị dữ liệu sinh viên trong MongoDB:**  
+  ![Kết quả MongoDB](Picture14.png)
+
+---
+
+## 5. Kết quả cuối cùng trên Terminal
 ```
 Danh sách sinh viên trong MongoDB:
 ┌─────────┬────────┬──────────────────┬──────┬──────┐

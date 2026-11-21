@@ -37,6 +37,9 @@
   cd Bai03/Bt04
   node bai04.js
   ```
+- **Ảnh minh chứng:**  
+  ![Chạy lệnh bai04.js](Bt04/Picture13.png)  
+  ![Kết quả MongoDB Bt04](Bt04/Picture14.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   Danh sách sinh viên trong MongoDB:
@@ -59,13 +62,9 @@
   cd Bai03/Bt05
   node bai05.js
   ```
-- **Ảnh minh chứng các bước:**
-  - *Lọc sinh viên điểm >= 7:*  
-    ![Lọc sinh viên điểm >= 7](Bt05/Picture2.png)
-  - *Cập nhật điểm sinh viên:*  
-    ![Cập nhật điểm](Bt05/Picture3.png)
-  - *Kiểm tra dữ liệu sau cập nhật:*  
-    ![Kết quả sau cập nhật](Bt05/Picture4.png)
+- **Ảnh minh chứng các bước:**  
+  ![Lọc sinh viên điểm >= 7](Bt05/Picture17.png)  
+  ![Cập nhật điểm sinh viên](Bt05/Picture18.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   Danh sách sinh viên có điểm >= 7 (sắp xếp giảm dần):
@@ -95,6 +94,9 @@
   cd Bai03/Bt06
   node bai06.js
   ```
+- **Ảnh minh chứng:**  
+  ![Chạy bai06.js](Bt06/Picture15.png)  
+  ![Bảng xếp loại học tập](Bt06/Picture16.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   BẢNG TỔNG HỢP KẾT QUẢ HỌC TẬP:
@@ -123,6 +125,8 @@
   cd Bai03/Bt07
   node bai07.js
   ```
+- **Ảnh minh chứng giao diện:**  
+  ![Giao diện Web Server Bài 07](Bt07/Picture19.png)
 - **Kết quả cuối cùng:**
   - `http://localhost:3001/` -> Giao diện điều hướng Card, click để chuyển trang.
   - `http://localhost:3001/hello?name=Minh` -> Thẻ kết quả nổi bật `Xin chào Minh` kèm nút quay lại.
