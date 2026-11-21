@@ -41,7 +41,7 @@ function getHtmlTemplate(title, content) {
         }
         .container {
             width: 100%;
-            max-width: 680px;
+            max-width: 600px;
             background: var(--card-bg);
             border-radius: 16px;
             box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
@@ -77,7 +77,7 @@ function getHtmlTemplate(title, content) {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 16px;
-            margin-top: 20px;
+            margin-top: 10px;
         }
         @media (max-width: 600px) {
             .grid { grid-template-columns: 1fr; }
@@ -86,11 +86,12 @@ function getHtmlTemplate(title, content) {
             background: #f8fafc;
             border: 1px solid #e2e8f0;
             border-radius: 12px;
-            padding: 20px;
+            padding: 24px 20px;
             transition: all 0.2s ease;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            text-align: center;
         }
         .card-action:hover {
             border-color: var(--primary);
@@ -99,16 +100,13 @@ function getHtmlTemplate(title, content) {
         }
         .card-action h3 {
             font-size: 18px;
-            margin-bottom: 8px;
+            margin-bottom: 10px;
             color: #0f172a;
-            display: flex;
-            align-items: center;
-            gap: 8px;
         }
         .card-action p {
             font-size: 13px;
             color: var(--text-muted);
-            margin-bottom: 16px;
+            margin-bottom: 20px;
             line-height: 1.5;
         }
         .btn {
@@ -117,17 +115,24 @@ function getHtmlTemplate(title, content) {
             background: var(--primary);
             color: #ffffff;
             text-decoration: none;
-            padding: 10px 16px;
+            padding: 12px 18px;
             border-radius: 8px;
             font-weight: 600;
             font-size: 14px;
-            transition: background 0.2s;
+            transition: all 0.2s;
             border: none;
             cursor: pointer;
             width: 100%;
         }
         .btn:hover {
             background: var(--primary-hover);
+            transform: scale(1.02);
+        }
+        .btn-success {
+            background: #059669;
+        }
+        .btn-success:hover {
+            background: #047857;
         }
         .btn-secondary {
             background: #f1f5f9;
@@ -136,21 +141,6 @@ function getHtmlTemplate(title, content) {
         }
         .btn-secondary:hover {
             background: #e2e8f0;
-        }
-        .form-group {
-            margin-top: 10px;
-        }
-        .form-group input {
-            width: 100%;
-            padding: 8px 12px;
-            border: 1px solid #cbd5e1;
-            border-radius: 6px;
-            margin-bottom: 8px;
-            font-size: 14px;
-        }
-        .form-group input:focus {
-            outline: none;
-            border-color: var(--primary);
         }
         .result-box {
             text-align: center;
@@ -177,38 +167,6 @@ function getHtmlTemplate(title, content) {
         .result-detail {
             font-size: 16px;
             color: #374151;
-        }
-        .test-links {
-            margin-top: 25px;
-            background: #f8fafc;
-            padding: 15px;
-            border-radius: 10px;
-            border: 1px dashed #cbd5e1;
-        }
-        .test-links h4 {
-            font-size: 14px;
-            color: #475569;
-            margin-bottom: 10px;
-        }
-        .test-links ul {
-            list-style: none;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-        .test-links a {
-            color: var(--primary);
-            text-decoration: none;
-            font-size: 13px;
-            background: #ffffff;
-            padding: 5px 10px;
-            border-radius: 6px;
-            border: 1px solid #e2e8f0;
-            transition: all 0.2s;
-        }
-        .test-links a:hover {
-            border-color: var(--primary);
-            background: #eef2ff;
         }
     </style>
 </head>
@@ -309,54 +267,24 @@ const server = http.createServer((req, res) => {
         return res.end(getHtmlTemplate('Phép tính tổng', content));
     }
 
-    // 3. Trang chủ / (Giao diện có nút click chuyển tiếp trang và form nhập linh hoạt)
+    // 3. Trang chủ / (Chỉ gồm 2 thẻ định danh Lời chào và Phép tính để click chuyển tiếp trang)
     if (pathname === '/' || pathname === '') {
         res.statusCode = 200;
         const content = `
             <div class="grid">
                 <!-- Card 1: Lời chào (Hello) -->
                 <div class="card-action">
-                    <div>
-                        <h3>👋 Lời chào</h3>
-                        <p>Click nút bên dưới để chuyển tiếp trang tới <code>/hello?name=Minh</code> hoặc nhập tên tùy ý.</p>
-                    </div>
-                    <div>
-                        <a href="/hello?name=Minh" class="btn">Chuyển tiếp: Xin chào Minh →</a>
-                        <form action="/hello" method="GET" class="form-group">
-                            <input type="text" name="name" placeholder="Hoặc nhập tên khác..." required>
-                            <button type="submit" class="btn" style="background: #6366f1;">Gửi lời chào</button>
-                        </form>
-                    </div>
+                    <h3>👋 Lời chào</h3>
+                    <p>Click chuyển tiếp trang tới <code>/hello?name=Minh</code></p>
+                    <a href="/hello?name=Minh" class="btn">Chuyển trang: Lời chào →</a>
                 </div>
 
                 <!-- Card 2: Phép tính tổng (Sum) -->
                 <div class="card-action">
-                    <div>
-                        <h3>➕ Phép tính</h3>
-                        <p>Click nút bên dưới để chuyển tiếp trang tới <code>/sum?a=10&b=20</code> hoặc tự nhập số.</p>
-                    </div>
-                    <div>
-                        <a href="/sum?a=10&b=20" class="btn" style="background: #059669;">Chuyển tiếp: Tổng = 30 →</a>
-                        <form action="/sum" method="GET" class="form-group">
-                            <input type="number" name="a" placeholder="Số a..." required>
-                            <input type="number" name="b" placeholder="Số b..." required>
-                            <button type="submit" class="btn" style="background: #10b981;">Tính tổng</button>
-                        </form>
-                    </div>
+                    <h3>➕ Phép tính</h3>
+                    <p>Click chuyển tiếp trang tới <code>/sum?a=10&b=20</code></p>
+                    <a href="/sum?a=10&b=20" class="btn btn-success">Chuyển trang: Phép tính →</a>
                 </div>
-            </div>
-
-            <!-- Các liên kết kiểm thử nhanh & thử nghiệm lỗi -->
-            <div class="test-links">
-                <h4>🔗 Liên kết click chuyển tiếp trang nhanh:</h4>
-                <ul>
-                    <li><a href="/hello?name=Cao%20V%C4%83n%20Th%C6%B0%E1%BB%A3ng">👋 Chào Cao Văn Thượng</a></li>
-                    <li><a href="/hello?name=Minh">👋 Chào Minh</a></li>
-                    <li><a href="/sum?a=10&b=20">➕ Tổng 10 + 20</a></li>
-                    <li><a href="/sum?a=50&b=100">➕ Tổng 50 + 100</a></li>
-                    <li><a href="/hello" style="color: #dc2626;">⚠️ Thử lỗi thiếu name</a></li>
-                    <li><a href="/sum?a=abc&b=20" style="color: #dc2626;">⚠️ Thử lỗi a=abc</a></li>
-                </ul>
             </div>
         `;
         return res.end(getHtmlTemplate('Trang chủ', content));
