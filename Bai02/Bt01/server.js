@@ -62,7 +62,7 @@ const server = http.createServer((req, res) => {
         <div class="card">
             <span class="badge">Node.js HTTP Server Thuần</span>
             <h1>BÀI THỰC HÀNH 02 - BT01</h1>
-            <p class="student-name">Sinh viên: Nguyễn Văn Thưởng</p>
+            <p class="student-name">Sinh viên: Cao Văn Thượng</p>
             <p style="color: #5f6368;">Lớp: CĐ-CNTT18B</p>
             <p style="color: #34a853; font-weight: bold;">Truy cập cổng 3000 thành công!</p>
         </div>

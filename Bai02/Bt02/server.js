@@ -91,7 +91,7 @@ const server = http.createServer((req, res) => {
                 <h2>HỒ SƠ SINH VIÊN</h2>
                 <div class="info-item">
                     <span class="label">Họ và tên:</span>
-                    <span class="value">Nguyễn Văn Thưởng</span>
+                    <span class="value">Cao Văn Thượng</span>
                 </div>
                 <div class="info-item">
                     <span class="label">Mã sinh viên:</span>
