@@ -31,13 +31,6 @@ VanThuong/
 │       └── Picture11.png # Ảnh trang web hiển thị profile sinh viên
 └── Bai03/                # Thao tác file, MongoDB, Module và Web Server
     ├── README.md
-    ├── bai03.js
-    ├── thongtin.txt
-    ├── bai04.js
-    ├── bai05.js
-    ├── bai06.js
-    ├── xulyDiem.js
-    ├── bai07.js
     ├── Bt03/
     │   ├── bai03.js
     │   ├── thongtin.txt
