@@ -74,6 +74,12 @@ VanThuong/
         ├── Picture23.png # Ảnh kết quả trang Phép tính (/sum?a=10&b=20)
         ├── Picture24.png # Ảnh kiểm thử lỗi thiếu tham số (/hello)
         └── Picture25.png # Ảnh kiểm thử lỗi không phải số (/sum?a=abc&b=20)
+    └── Bt10/
+        ├── node_modules/ # Bản MongoDB độc lập
+        ├── package.json
+        ├── package-lock.json
+        ├── README.md
+        └── bai10.js      # Chạy trên database riêng qlsinhvien_bt10 (aggregate & $lookup)
 ```
 
 ---
@@ -281,6 +287,29 @@ VanThuong/
   - `http://localhost:3001/hello?name=Minh` -> Thẻ kết quả nổi bật `Xin chào Minh` kèm nút quay lại trang chủ.
   - `http://localhost:3001/sum?a=10&b=20` -> Thẻ kết quả nổi bật `Tổng = 30` kèm nút quay lại trang chủ.
   - Khi thiếu tham số hoặc sai kiểu số: Thẻ báo lỗi mã 400 rõ ràng.
+
+---
+
+### 9. Bài 03 / Bt10: Liên kết hai Collection trong MongoDB ($lookup)
+- **Thư mục:** `Bai03/Bt10/`
+- **Cấu hình độc lập:** Bản database riêng `qlsinhvien_bt10`, `node_modules` riêng.
+- **Lệnh thực hiện:**
+  ```bash
+  cd Bai03/Bt10
+  node bai10.js
+  ```
+- **Kết quả cuối cùng trên Terminal:**
+  ```
+  Danh sách sinh viên kèm tên khoa tương ứng:
+  ┌─────────┬────────┬──────────────────┬─────────┬───────────────────────┐
+  │ (index) │ Mã SV  │ Họ và Tên        │ Mã Khoa │ Tên Khoa              │
+  ├─────────┼────────┼──────────────────┼─────────┼───────────────────────┤
+  │ 0       │ 'SV01' │ 'Cao Văn Thượng' │ 'CNTT'  │ 'Công nghệ thông tin' │
+  │ 1       │ 'SV02' │ 'Trần Thị Mai'   │ 'QTKD'  │ 'Quản trị kinh doanh' │
+  │ 2       │ 'SV03' │ 'Lê Hoàng Nam'   │ 'CNTT'  │ 'Công nghệ thông tin' │
+  │ 3       │ 'SV04' │ 'Phạm Minh Tuấn' │ 'DTVT'  │ 'Điện tử viễn thông'  │
+  └─────────┴────────┴──────────────────┴─────────┴───────────────────────┘
+  ```
 
 ---
 

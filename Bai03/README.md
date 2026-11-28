@@ -149,3 +149,26 @@
   - `http://localhost:3001/hello?name=Minh` -> Thẻ kết quả nổi bật `Xin chào Minh` kèm nút quay lại.
   - `http://localhost:3001/sum?a=10&b=20` -> Thẻ kết quả nổi bật `Tổng = 30` kèm nút quay lại.
   - Thiếu tham số hoặc sai định dạng: Thẻ thông báo lỗi mã 400 rõ ràng.
+
+---
+
+### 6. Bài 03 / Bt10: Liên kết hai Collection trong MongoDB (`bai10.js`)
+- **Cấu hình độc lập:** Bản database riêng `qlsinhvien_bt10`, thư mục `node_modules` và `package.json` riêng.
+- **Lệnh thực hiện:**
+  ```bash
+  cd Bai03/Bt10
+  node bai10.js
+  ```
+- **Kết quả cuối cùng trên Terminal:**
+  ```
+  Danh sách sinh viên kèm tên khoa tương ứng:
+  ┌─────────┬────────┬──────────────────┬─────────┬───────────────────────┐
+  │ (index) │ Mã SV  │ Họ và Tên        │ Mã Khoa │ Tên Khoa              │
+  ├─────────┼────────┼──────────────────┼─────────┼───────────────────────┤
+  │ 0       │ 'SV01' │ 'Cao Văn Thượng' │ 'CNTT'  │ 'Công nghệ thông tin' │
+  │ 1       │ 'SV02' │ 'Trần Thị Mai'   │ 'QTKD'  │ 'Quản trị kinh doanh' │
+  │ 2       │ 'SV03' │ 'Lê Hoàng Nam'   │ 'CNTT'  │ 'Công nghệ thông tin' │
+  │ 3       │ 'SV04' │ 'Phạm Minh Tuấn' │ 'DTVT'  │ 'Điện tử viễn thông'  │
+  └─────────┴────────┴──────────────────┴─────────┴───────────────────────┘
+  ```
+
