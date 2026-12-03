@@ -1,0 +1,28 @@
+{
+  "name": "baitapvidu-express",
+  "version": "1.0.0",
+  "description": "Các ví dụ minh họa về Express Framework - Bài 04 NodeJS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "route": "node express_route.js",
+    "middleware": "node express_middleware.js",
+    "pug": "node express_pug.js",
+    "handlebars": "node express_handlebars.js",
+    "error": "node express_errorhandling.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "pug",
+    "handlebars"
+  ],
+  "author": "Cao Văn Thượng - CDCNTT18B29",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "express-handlebars": "^8.0.1",
+    "pug": "^3.0.3"
+  }
+}
