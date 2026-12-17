@@ -36,7 +36,19 @@
 
 ---
 
-## 4. Kết quả cuối cùng trên Terminal
+## 4. Ảnh minh chứng các bước và kết quả thực hiện
+- **Ảnh minh chứng 1 (Thực thi lệnh trên Terminal):**  
+  ![Thực thi lệnh node bai10.js](anh1.png)
+
+- **Ảnh minh chứng 2 (Dữ liệu trong MongoDB):**  
+  ![Dữ liệu các collection trong MongoDB](anh2.png)
+
+- **Ảnh minh chứng 3 (Kết quả liên kết hai collection):**  
+  ![Kết quả aggregate và lookup](anh3.png)
+
+---
+
+## 5. Kết quả cuối cùng trên Terminal
 ```
 Danh sách sinh viên kèm tên khoa tương ứng:
 ┌─────────┬────────┬──────────────────┬─────────┬───────────────────────┐

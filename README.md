@@ -72,7 +72,10 @@ VanThuong/
         ├── package.json
         ├── package-lock.json
         ├── README.md
-        └── bai10.js      # Chạy trên database riêng qlsinhvien_bt10 (aggregate & $lookup)
+        ├── bai10.js      # Chạy trên database riêng qlsinhvien_bt10 (aggregate & $lookup)
+        ├── anh1.png      # Ảnh thực thi lệnh bai10.js trên Terminal
+        ├── anh2.png      # Ảnh dữ liệu collection trong MongoDB
+        └── anh3.png      # Ảnh kết quả liên kết hai collection
 ```
 
 ---
@@ -291,6 +294,13 @@ VanThuong/
   cd Bai03/Bt10
   node bai10.js
   ```
+- **Ảnh minh chứng các bước:**  
+  - *Thực thi lệnh trên Terminal:*  
+    ![Chạy lệnh bai10.js](Bai03/Bt10/anh1.png)  
+  - *Dữ liệu collection trong MongoDB:*  
+    ![Dữ liệu MongoDB](Bai03/Bt10/anh2.png)  
+  - *Kết quả liên kết hai collection:*  
+    ![Kết quả aggregate](Bai03/Bt10/anh3.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   Danh sách sinh viên kèm tên khoa tương ứng:

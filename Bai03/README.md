@@ -159,6 +159,13 @@
   cd Bai03/Bt10
   node bai10.js
   ```
+- **Ảnh minh chứng các bước:**  
+  - *Thực thi lệnh trên Terminal:*  
+    ![Chạy lệnh bai10.js](Bt10/anh1.png)  
+  - *Dữ liệu collection trong MongoDB:*  
+    ![Dữ liệu MongoDB](Bt10/anh2.png)  
+  - *Kết quả liên kết hai collection:*  
+    ![Kết quả aggregate](Bt10/anh3.png)
 - **Kết quả cuối cùng trên Terminal:**
   ```
   Danh sách sinh viên kèm tên khoa tương ứng:
