@@ -17,7 +17,7 @@
 NodeJs/Bai04/Bt01/
 ├── public/
 │   └── style.css
-├── screenshots/
+├── images/
 │   ├── 01-npm-init-install.png
 │   ├── 02-npm-start-localhost.png
 │   ├── 03-home.png
@@ -36,7 +36,7 @@ NodeJs/Bai04/Bt01/
 ### Các lệnh thực hiện (PowerShell)
 ```powershell
 cd NodeJs
-mkdir Bai04\Bt01\public, Bai04\Bt01\screenshots -Force
+mkdir Bai04\Bt01\public, Bai04\Bt01\images -Force
 cd Bai04\Bt01
 
 npm init -y
@@ -47,15 +47,15 @@ npm start
 
 ### Ảnh chạy các bước và kết quả cuối cùng
 1. **Khởi tạo dự án và cài đặt Express:**
-   ![Khởi tạo và cài đặt Express](./screenshots/01-npm-init-install.png)
+   ![Khởi tạo và cài đặt Express](./images/01-npm-init-install.png)
 2. **Khởi chạy server trên `localhost`:**
-   ![Khởi chạy server localhost](./screenshots/02-npm-start-localhost.png)
+   ![Khởi chạy server localhost](./images/02-npm-start-localhost.png)
 3. **Giao diện trang chủ (`/`):**
-   ![Trang chủ localhost](./screenshots/03-home.png)
+   ![Trang chủ localhost](./images/03-home.png)
 4. **Các trang điều hướng (`/about`, `/skills`, `/hobbies`, `/contact`):**
-   ![Các trang giới thiệu, kỹ năng, sở thích, liên hệ](./screenshots/04-about-skills-hobbies-contact.png)
+   ![Các trang giới thiệu, kỹ năng, sở thích, liên hệ](./images/04-about-skills-hobbies-contact.png)
 5. **Xử lý đường dẫn không tồn tại (HTTP 404):**
-   ![Trang lỗi 404](./screenshots/05-404.png)
+   ![Trang lỗi 404](./images/05-404.png)
 
 ### Kết quả đạt được
 - Server chạy ổn định tại `http://localhost:3000`.
@@ -83,7 +83,7 @@ npm start
    - **Start Command:** `npm start`
 4. Nhấn **Create Web Service**, chờ deploy sang trạng thái **Live** và kiểm tra lại toàn bộ 5 route + trang `404`.
 5. Ảnh xác nhận triển khai thành công:
-   ![Ứng dụng đã triển khai trên Render](./screenshots/06-render-deployed.png)
+   ![Ứng dụng đã triển khai trên Render](./images/06-render-deployed.png)
 
 ### Đường link ứng dụng đã triển khai thành công
 - **Live URL:** `https://<ten-service-cua-ban>.onrender.com`
