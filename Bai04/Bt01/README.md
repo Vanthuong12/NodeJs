@@ -105,4 +105,4 @@ npm start
    ![Ứng dụng đã triển khai trên Render](./images/06-render-deployed.png)
 
 ### Đường link ứng dụng đã triển khai thành công
-- **Live URL:** `https://<ten-service-cua-ban>.onrender.com`
+- **Live URL:** https://nodejs-k79l.onrender.com/
