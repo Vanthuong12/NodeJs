@@ -48,13 +48,32 @@ npm start
 ### Ảnh chạy các bước và kết quả cuối cùng
 1. **Khởi tạo dự án và cài đặt Express:**
    ![Khởi tạo và cài đặt Express](./images/01-npm-init-install.png)
-2. **Khởi chạy server trên `localhost`:**
+
+
+
+   
+3. **Khởi chạy server trên `localhost`:**
    ![Khởi chạy server localhost](./images/02-npm-start-localhost.png)
-3. **Giao diện trang chủ (`/`):**
+
+
+
+
+   
+5. **Giao diện trang chủ (`/`):**
    ![Trang chủ localhost](./images/03-home.png)
-4. **Các trang điều hướng (`/about`, `/skills`, `/hobbies`, `/contact`):**
+
+
+
+
+   
+7. **Các trang điều hướng (`/about`, `/skills`, `/hobbies`, `/contact`):**
    ![Các trang giới thiệu, kỹ năng, sở thích, liên hệ](./images/04-about-skills-hobbies-contact.png)
-5. **Xử lý đường dẫn không tồn tại (HTTP 404):**
+
+
+
+
+   
+9. **Xử lý đường dẫn không tồn tại (HTTP 404):**
    ![Trang lỗi 404](./images/05-404.png)
 
 ### Kết quả đạt được
